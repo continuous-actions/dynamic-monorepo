@@ -20,7 +20,7 @@ jobs:
       has_build: ${{ steps.plan.outputs.has_build }}
       has_docker: ${{ steps.plan.outputs.has_docker }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: continuous-actions/dynamic-monorepo@v1
         id: plan
 
